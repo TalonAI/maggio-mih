@@ -4,15 +4,15 @@ import { CONSENT_TEXT, validateClient } from './lib/signupValidate.js';
 
 const SAMPLES = [
   {
-    text: "1. READ [2 min]: Long email thread? Gmail's Gemini puts an AI Overview at the top with the key points, and the side panel lists next steps and action items.",
-    href: 'https://workspace.google.com/products/gmail/ai/',
+    text: '1. TRY [Personal, 2 min]: Got a confusing medical lab result, insurance EOB, or contractor quote? Snap a photo in ChatGPT and ask: "Explain this in plain English, flag anything unusual, and give me 3 questions to ask."',
+    href: 'https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq',
   },
   {
-    text: "2. CLICK [3 min]: Driving or walking? Tap the voice icon in ChatGPT and talk through tomorrow's priorities out loud. The transcript stays in the chat so you can drop it into your to-do list.",
+    text: "2. CLICK [Work, 3 min]: Driving or walking? Tap the voice icon in ChatGPT and talk through tomorrow's priorities out loud. The transcript stays in the chat so you can drop it into your to-do list.",
     href: 'https://help.openai.com/en/articles/8400625-voice-mode-faq',
   },
   {
-    text: "3. LISTEN: Upload a long report or PDF to Google's NotebookLM and generate an Audio Overview. Two AI hosts walk through it like a podcast on your commute.",
+    text: "3. LISTEN [Work or Personal]: Upload a long report or PDF to Google's NotebookLM and generate an Audio Overview. Two AI hosts walk through it like a podcast on your commute.",
     href: 'https://support.google.com/notebooklm/answer/16212820?hl=en',
   },
 ];
@@ -211,9 +211,9 @@ function SampleIssue() {
   return (
     <div className="sample">
       <h2>See exactly what you'll get</h2>
-      <p className="dek">A real Tuesday issue, as it lands on your phone.</p>
+      <p className="dek">A real sample issue, as it lands on your phone.</p>
       <article className="bubble" aria-label="Sample text from Paul Maggio">
-        <p className="bubble-from">Paul Maggio | Tue | Work</p>
+        <p className="bubble-from">Paul Maggio | Sample | Work + Personal</p>
         <ul>
           {SAMPLES.map((item) => (
             <li key={item.href}>
@@ -222,7 +222,7 @@ function SampleIssue() {
             </li>
           ))}
         </ul>
-        <p className="bubble-reply">Reply with the one work task you'd hand to AI.</p>
+        <p className="bubble-reply">Reply with the one task you'd hand to AI this week.</p>
       </article>
     </div>
   );

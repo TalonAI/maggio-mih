@@ -1,5 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import fs from 'node:fs';
+import path from 'node:path';
 
 function ensureResponse(res) {
   if (typeof res.status !== 'function') {
@@ -31,6 +33,16 @@ function readRaw(req) {
 export default defineConfig({
   plugins: [
     react(),
+    {
+      name: 'spa-compliance-routes',
+      apply: 'build',
+      closeBundle() {
+        const dist = path.resolve('dist');
+        const html = fs.readFileSync(path.join(dist, 'index.html'));
+        fs.writeFileSync(path.join(dist, 'privacy.html'), html);
+        fs.writeFileSync(path.join(dist, 'terms.html'), html);
+      },
+    },
     {
       name: 'local-signup-api',
       configureServer(server) {

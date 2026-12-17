@@ -532,8 +532,16 @@ button {
   line-height: 1.45;
 }
 
-.fit-card-not li {
-  border-left-color: #4b739c;
+.fit-card-not p {
+  padding-left: 14px;
+  border-left: 2px solid #4b739c;
+  color: #243140;
+  font-size: 16.5px;
+  line-height: 1.5;
+}
+
+.fit-card-not p + p {
+  margin-top: 14px;
 }
 
 .band {
@@ -703,7 +711,7 @@ button {
   .fit-grid {
     grid-template-columns: 1fr 1fr;
     gap: 22px;
-    align-items: stretch;
+    align-items: start;
   }
 }
 

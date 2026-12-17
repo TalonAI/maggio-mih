@@ -8,8 +8,8 @@ const SAMPLES = [
     href: 'https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq',
   },
   {
-    text: "2. CLICK [Work, 3 min]: Driving or walking? Tap the voice icon in ChatGPT and talk through tomorrow's priorities out loud. The transcript stays in the chat so you can drop it into your to-do list.",
-    href: 'https://help.openai.com/en/articles/8400625-voice-mode-faq',
+    text: '2. READ [Timely, 4 min]: AI "agents" are everywhere right now. What they actually do, where they help, and whether you need one yet.',
+    href: 'https://www.anthropic.com/research/building-effective-agents',
   },
   {
     text: "3. LISTEN [Work or Personal]: Upload a long report or PDF to Google's NotebookLM and generate an Audio Overview. Two AI hosts walk through it like a podcast on your commute.",
@@ -253,7 +253,7 @@ export default function Landing() {
                 Cut through the AI noise and keep the real signal. No selling, no hype, no clickbait.
               </p>
               <p>
-                Two or three quick hits, straight to your phone from Paul Maggio. Tuesday is for work. Friday is for personal and family. Click, watch or read. Done.
+                Two or three quick hits, straight to your phone from Paul Maggio. Practical tips, and plain-English reads or short videos on what is new. Tuesday is for work. Friday is for personal and family. Click, watch or read. Done.
               </p>
             </div>
             <ul className="values">
@@ -288,7 +288,7 @@ export default function Landing() {
         <div className="band-inner">
           <h2>Is this for you?</h2>
           <p className="fit-lead">
-            You stay sharp on AI in five minutes a week, without spending hours digging through X, YouTube, or hype newsletters.
+            You stay sharp on AI in five minutes a week: practical tips, plus plain-English takes on timely topics. Short reads or videos. No hours digging through X, YouTube, or hype newsletters.
           </p>
           <div className="fit-grid">
             <article className="fit-card">
@@ -302,11 +302,8 @@ export default function Landing() {
             </article>
             <article className="fit-card fit-card-not">
               <h3>Who it's not for</h3>
-              <ul>
-                <li>AI hobbyists, developers, or people already reading five AI newsletters a day.</li>
-                <li>Anyone chasing "make $10k/month with AI" clickbait or get-rich-quick prompts.</li>
-                <li>People looking for a 45-minute lecture, a sales funnel, or a $997 course.</li>
-              </ul>
+              <p>AI hobbyists and coders already reading five newsletters a day.</p>
+              <p>Anyone chasing "make $10k/month with AI" clickbait, hype threads, or $997 courses.</p>
             </article>
           </div>
         </div>

@@ -1,4 +1,10 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/privacy", "destination": "/index" },
+    { "source": "/terms", "destination": "/index" },
+    { "source": "/((?!api/).*)", "destination": "/index" }
+  ]
 }

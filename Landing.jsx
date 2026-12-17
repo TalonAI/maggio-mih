@@ -242,7 +242,6 @@ export default function Landing() {
         <div className="hero-grid">
           <div className="hero-copy">
             <p className="eyebrow">MIH: MAKE IT HAPPEN</p>
-            <p className="brand">MIH AI Signal</p>
             <h1>
               Practical AI.<br />
               Two texts a week.<br />

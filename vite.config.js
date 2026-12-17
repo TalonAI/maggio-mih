@@ -31,6 +31,11 @@ function readRaw(req) {
 }
 
 export default defineConfig({
+  build: {
+    // Keep classic min-width/max-width queries. Lightning CSS otherwise
+    // emits range syntax that older phone browsers drop.
+    cssTarget: ['chrome100', 'safari15', 'firefox100', 'edge100'],
+  },
   plugins: [
     react(),
     {

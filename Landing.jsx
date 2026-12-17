@@ -284,6 +284,34 @@ export default function Landing() {
         </div>
       </section>
 
+      <section className="fit">
+        <div className="band-inner">
+          <h2>Is this for you?</h2>
+          <p className="fit-lead">
+            You stay sharp on AI in five minutes a week, without spending hours digging through X, YouTube, or hype newsletters.
+          </p>
+          <div className="fit-grid">
+            <article className="fit-card">
+              <h3>Who this is for</h3>
+              <ul>
+                <li>Capable, tech-comfortable adults who run real businesses, teams, or busy households.</li>
+                <li>You already use AI (or are comfortable trying it), and you know it matters.</li>
+                <li>You don't have time to track every new model, tool, or headline, and you don't want to fall behind.</li>
+                <li>You want a trusted peer to filter the week down to two or three things you can use right away.</li>
+              </ul>
+            </article>
+            <article className="fit-card fit-card-not">
+              <h3>Who it's not for</h3>
+              <ul>
+                <li>AI hobbyists, developers, or people already reading five AI newsletters a day.</li>
+                <li>Anyone chasing "make $10k/month with AI" clickbait or get-rich-quick prompts.</li>
+                <li>People looking for a 45-minute lecture, a sales funnel, or a $997 course.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section className="band">
         <div className="band-inner">
           <h2>How it works</h2>

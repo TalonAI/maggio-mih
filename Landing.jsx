@@ -302,12 +302,12 @@ export default function Landing() {
         <div className="band-inner who-inner">
           <h2>Who's behind this</h2>
           <p className="name">Paul Maggio</p>
-          <p className="creds">COO. USAFA '90. Air Force veteran.</p>
+          <p className="creds">COO. Air Force veteran. Founder of Maggio MIH (Make It Happen).</p>
           <p>
-            MIH AI Signal is how I cut through the AI noise. No selling, no hype, no clickbait. You get only what you really need, so you don't feel left behind and don't feel like you're drinking from a firehose.
+            MIH stands for Make It Happen: find the friction, cut the noise, and move. I run my own workday on AI for meetings, research, email, and follow-ups.
           </p>
           <p>
-            I run my workday on AI: meetings, email, research, follow-ups. No hype, just what saves time for people who run businesses and lives. Every item is checked by me before it goes out.
+            No hype, no clickbait, no hard sell. Just the few things that actually save time so you can make it happen in business and life. Every item is checked by me before it goes out.
           </p>
         </div>
       </section>

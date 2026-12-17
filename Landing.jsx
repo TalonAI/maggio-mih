@@ -332,7 +332,7 @@ export default function Landing() {
             MIH stands for Make It Happen: find the friction, cut the noise, and move. I run my own workday on AI for meetings, research, email, and follow-ups.
           </p>
           <p>
-            No hype, no clickbait, no hard sell. Just the few things that actually save time so you can make it happen in business and life. Every item is checked by me before it goes out.
+            No hype, no clickbait, no hard sell. Just the few things that actually save time so you can make it happen in business and life. Every item is selected and checked by me before it goes out.
           </p>
         </div>
       </section>

@@ -1,29 +1,25 @@
-import React, { useState } from 'react';
+import Landing from './Landing.jsx';
+import Privacy from './Privacy.jsx';
+import Terms from './Terms.jsx';
+import { NotFound } from './components.jsx';
 
-function App() {
-  const [activePage, setActivePage] = useState('home');
+const TITLES = {
+  '/': 'MIH AI Signal | Practical AI by Text from Paul Maggio',
+  '/privacy': 'Privacy Policy | MIH AI Signal',
+  '/terms': 'Terms | MIH AI Signal',
+};
 
-  const renderPage = () => {
-    switch (activePage) {
-      case 'assessment':
-        return <window.Assessment setActivePage={setActivePage} />;
-      case 'services':
-        return <window.Services setActivePage={setActivePage} />;
-      case 'about':
-        return <window.About setActivePage={setActivePage} />;
-      case 'home':
-      default:
-        return <window.Home setActivePage={setActivePage} />;
-    }
-  };
-
-  return (
-    <>
-      <window.Nav activePage={activePage} setActivePage={setActivePage} />
-      <main>{renderPage()}</main>
-      <window.Footer setActivePage={setActivePage} />
-    </>
-  );
+function normalizePath(pathname) {
+  if (!pathname || pathname === '/') return '/';
+  return pathname.replace(/\/+$/, '') || '/';
 }
 
-window.App = App;
+export default function App() {
+  const path = normalizePath(window.location.pathname);
+  document.title = TITLES[path] || 'Page not found | MIH AI Signal';
+
+  if (path === '/') return <Landing />;
+  if (path === '/privacy') return <Privacy />;
+  if (path === '/terms') return <Terms />;
+  return <NotFound />;
+}

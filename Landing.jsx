@@ -97,7 +97,7 @@ function SignupCard() {
         <div className="confirm" role="status">
           <p className="confirm-title">You're in.</p>
           <p>
-            You're on the beta list for MIH AI Signal. Watch for a welcome text from Paul Maggio with my contact card once our text line goes live.
+            You're in the founding beta for MIH AI Signal. Watch for a welcome text from Paul Maggio with my contact card once our text line goes live.
           </p>
         </div>
       ) : (
@@ -267,7 +267,7 @@ export default function Landing() {
               </li>
             </ul>
             <p className="offer">
-              Free for the first 50 people, for two months. After that, $5/month. Beta members keep $5/month locked as founding members.
+              <strong>Free founding beta.</strong> First 50 spots for driven, disciplined operators. Zero cost during beta. No credit card required. Opt out anytime.
             </p>
           </div>
 

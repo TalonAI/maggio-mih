@@ -16,9 +16,9 @@ export default function Terms() {
           MIH AI Signal sends 2 practical AI texts per week. Tuesday is for work. Friday is for personal and family. Each text is a short set of things you can read, click, or listen to.
         </p>
 
-        <h2>Price</h2>
+        <h2>Founding beta</h2>
         <p>
-          The first 50 members get a free 2-month beta. After that, MIH AI Signal is an optional $5/month. Beta members keep $5/month locked as founding members. Consent to receive texts is not a condition of any purchase.
+          MIH AI Signal is a free founding beta for the first 50 members. Zero cost during beta. No credit card required. Opt out anytime. Consent to receive texts is not a condition of any purchase.
         </p>
 
         <h2>Message frequency</h2>

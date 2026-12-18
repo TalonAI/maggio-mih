@@ -19,7 +19,7 @@ const SAMPLES = [
 
 const STEPS = [
   'Sign up with your cell.',
-  'Save my contact card from the welcome text so messages show "Paul Maggio".',
+  'Save the MIH AI Signal contact card from the welcome text so messages show "MIH AI Signal".',
   'Get two texts a week: Tuesday for work, Friday for personal and family.',
 ];
 
@@ -97,7 +97,7 @@ function SignupCard() {
         <div className="confirm" role="status">
           <p className="confirm-title">You're in.</p>
           <p>
-            You're in the founding beta for MIH AI Signal. Watch for a welcome text from Paul Maggio with my contact card once our text line goes live.
+            You're in the founding beta for MIH AI Signal. Watch for a welcome text with the MIH AI Signal contact card once our text line goes live.
           </p>
         </div>
       ) : (
@@ -212,8 +212,8 @@ function SampleIssue() {
     <div className="sample">
       <h2>See exactly what you'll get</h2>
       <p className="dek">A real sample issue, as it lands on your phone.</p>
-      <article className="bubble" aria-label="Sample text from Paul Maggio">
-        <p className="bubble-from">Paul Maggio | Sample | Work + Personal</p>
+      <article className="bubble" aria-label="Sample text from MIH AI Signal">
+        <p className="bubble-from">MIH AI Signal | Sample | Work + Personal</p>
         <ul>
           {SAMPLES.map((item) => (
             <li key={item.href}>
@@ -263,7 +263,7 @@ export default function Landing() {
                 <strong>A trusted source.</strong> Only what you really need, so you don't feel left behind and don't feel like you're drinking from a firehose.
               </li>
               <li>
-                <strong>From a person you know.</strong> Texts come from "Paul Maggio", saved in your contacts. Built for owners, consultants, parents, people who run things.
+                <strong>From a person you know.</strong> Paul Maggio writes them. They show up as "MIH AI Signal", saved in your contacts. Built for owners, consultants, parents, people who run things.
               </li>
             </ul>
             <p className="offer">
@@ -326,7 +326,7 @@ export default function Landing() {
         <div className="band-inner who-inner">
           <h2>Who's behind this</h2>
           <p className="name">Paul Maggio</p>
-          <p className="creds">COO. Air Force veteran. Founder of Maggio MIH (Make It Happen).</p>
+          <p className="creds">COO. Veteran. Founder of Maggio MIH (Make It Happen).</p>
           <p>
             MIH stands for Make It Happen: find the friction, cut the noise, and move. I run my own workday on AI for meetings, research, email, and follow-ups.
           </p>
